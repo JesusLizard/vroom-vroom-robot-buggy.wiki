@@ -13,29 +13,32 @@ Note the usage of left and right, as opposed to A and B. This means you can wire
 There are 4 methods for controlling the drivetrain. Each takes the parameter power. This defines how much power the action should be completed with. Each function has been created in a way so as to gradually change the power on the motor. This avoids sudden changes in current draw, intended to avoid overloads and bad stuff happening. However it is still recommended to put a capacitor in parallel with the VCC and GND pins of the L9110S chip.
 
 ## Begin #
+```C++
+drive.begin();
+```
 This is an important method, it is required that it is called from the setup loop, as it configures the pins.
 
 ### Forward #
 ```C++
-forward(int power);
+drive.forward(int power);
 ```
 
 Drives the drivetrain forwards with the power specified.
 ### Backward #
 ```C++
-backward(int power);
+drive.backward(int power);
 ```
 
 Drives the drivetrain backwards with the power specified.
 ### Turn Left #
 ```C++
-turnLeft(int power);
+drive.turnLeft(int power);
 ```
 
 Does a turn on the spot to the left with the specified power.
 ### Turn Right #
 ```C++
-turnRight(int power);
+drive.turnRight(int power);
 ```
 
 Does a turn on the spot to the right with the specified power.
