@@ -12,6 +12,9 @@ Note the usage of left and right, as opposed to A and B. This means you can wire
 ## Methods #
 There are 4 methods for controlling the drivetrain. Each takes the parameter power. This defines how much power the action should be completed with. Each function has been created in a way so as to gradually change the power on the motor. This avoids sudden changes in current draw, intended to avoid overloads and bad stuff happening. However it is still recommended to put a capacitor in parallel with the VCC and GND pins of the L9110S chip.
 
+## Begin #
+This is an important method, it is required that it is called from the setup loop, as it configures the pins.
+
 ### Forward #
 ```C++
 forward(int power);
