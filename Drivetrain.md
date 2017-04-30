@@ -7,3 +7,12 @@ Instances are created through the constructor like so:
 ```C++
 Drive drive(int leftA, int leftB, int rightA, int rightB);
 ```
+Note the usage of left and right, as opposed to A and B. This means you can wire it however, just make sure that the left parameters are for the pins the left wheel is connected to, to ensure that turning works correctly.
+
+## Forward #
+
+## Backward #
+
+## Turn Left #
+
+## Turn Right #
