@@ -1,7 +1,5 @@
 # Infrared Class #
-The infrared class is designed for implementing infrared object sensors like the one below.
-
-![Infrared Object Sensor](https://photos.google.com/share/AF1QipPdRXAFbC-ks_cV1jpp8TyvgSBnWp0RacBgu1hc60zit-ufahhvaLD49URvy9g_kA/photo/AF1QipMr_bzhQ_QZXatBJLeG7S1CI18n_6VWNgy6ReBR?key=dG5sNWRpbFgzLVhFQW9DbmJUdXNZc19mOVI2c213)
+The infrared class is designed for implementing infrared object sensors that work in a boolean fashion.
 
 It can be attached via the constructor
 
