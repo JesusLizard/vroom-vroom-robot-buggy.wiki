@@ -6,3 +6,18 @@ Ultrasonic ultrasonic(int trig, int echo);
 ```
 
 The trig parameter is the pin number for the trigger pin of the module, and echo is the echo pin of the module.
+
+## Methods #
+
+### Begin #
+```C++
+ultrasonic.begin();
+```
+
+This needs to be called in the setup loop, or the sensor may not work.
+
+### Ping #
+```C++
+ultrasonic.ping();
+```
+This function pings the ultrasonic sensor, and returns the result in centimetres.
