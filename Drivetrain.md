@@ -4,4 +4,6 @@ This class outlines methods for controlling the drivetrain of the robot. This is
 
 Instances are created through the constructor like so:
 
-    ` Drive drive(int leftA, int leftB, int rightA, int rightB); `
+'''C++
+Drive drive(int leftA, int leftB, int rightA, int rightB);
+'''
