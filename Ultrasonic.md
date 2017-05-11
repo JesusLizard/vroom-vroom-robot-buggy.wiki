@@ -20,4 +20,4 @@ This needs to be called in the setup loop, or the sensor may not work.
 ```C++
 ultrasonic.ping();
 ```
-This function pings the ultrasonic sensor, and returns the result in centimetres.
+This function pings the ultrasonic sensor, and returns the result as a float in centimetres.
